@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x c:\\\\Users\\\\davep\\\\Desktop\\\\compresor\\\\menu_compresor.py)",
+      "Bash(chmod +x /c/Users/davep/Desktop/compresor/menu_compresor.py)",
+      "Bash(/c/Users/davep/Desktop/compresor/menu_compresor.py)",
+      "Bash(python /c/Users/davep/Desktop/compresor/menu_compresor.py)",
+      "Bash(unzip -l /c/Users/davep/Desktop/compresor/test.txt.zip)",
+      "Bash(unzip -l /c/Users/davep/Desktop/compresor/prueba.txt.zip)",
+      "Bash(unzip -l /c/Users/davep/Desktop/compresor/main.py.zip)",
+      "Bash(chmod +x /c/Users/davep/Desktop/compresor/menu_unificado.py)",
+      "Bash(awk '{print $9}')",
+      "Bash(timeout 2 python /c/Users/davep/Desktop/compresor/menu_unificado.py)"
+    ]
+  }
+}
